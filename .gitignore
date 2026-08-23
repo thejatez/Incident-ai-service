@@ -1,0 +1,8 @@
+__pycache__/
+.env
+.venv/
+.chromadb/
+.chroma_db/
+.chroma_db_gemini/
+.incident_rag_store.json
+*.pyc
