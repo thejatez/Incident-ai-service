@@ -6,3 +6,4 @@ python-dotenv==1.0.1
 chromadb==0.5.7
 google-genai==2.18.1
 kafka-python==2.0.2
+openai>=1.50.0
